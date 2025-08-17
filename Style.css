@@ -1,0 +1,210 @@
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: black;
+  color: white;
+  scroll-behavior: smooth;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: black;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-links li a:hover {
+  color: #bbb;
+}
+
+/* Burger Menu (Mobile) */
+.burger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.burger div {
+  width: 25px;
+  height: 3px;
+  background: white;
+  transition: 0.3s;
+}
+
+/* Sections */
+.section {
+  padding: 100px 20px;
+  text-align: center;
+  
+}
+
+.home {
+  background:black
+}
+
+.moon {
+  margin-top:30px;
+  width: 350px;
+  animation: spin 20s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+/* Footer */
+footer {
+  background: #1a1a1a;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-links {
+    flex-direction: column;
+    background-color: #1a1a1a;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 100%;
+    display: none;
+    padding: 1rem 0;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .burger {
+    display: flex;
+  }
+}
+
+
+
+    .transparent-button {
+      background-color: transparent; /* Button background transparent */
+      border: 2px solid green;        /* Optional: white border for visibility */
+      color: white;                  /* Text color */
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 5px;
+      margin-right:210px;
+    }
+
+    .transparent-button:hover {
+      background-color: rgba(255, 255, 255, 0.2); /* Slight highlight on hover */
+    }
+
+#yo{
+  margin-right:300px;
+}
+
+
+
+
+
+
+.nasa-footer {
+  width: 350px;
+  height: 500px;
+  background-color: black;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  border-top: 4px solid green;
+   border-bottom: 4px solid green
+  border-radius: 8px 8px 0 0;
+  margin: 50px auto;
+  text-align: center;
+}
+
+.social-icons {
+  display: flex;
+  gap: 20px;
+  
+ 
+}
+
+.social-icons a {
+  color: #00d9ff;
+  font-size: 24px;
+  transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #ffffff;
+}
+
+.footer-text p {
+  margin: 5px 0;
+  font-size: 14px;
+  color: #cfd8dc;
+}
+
+.footer-text span {
+  color: #00d9ff;
+  font-weight: bold;
+}
+
+
+
+.footer-text{
+  margin-top:100px;
+    
+
+}
+  
+  
+  #o{
+    margin-left:10px;
+  }
+  
+  
+  
+  
+  
+  
+  
+  
+  
+ 
+  
+  
